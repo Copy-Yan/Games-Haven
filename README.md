@@ -38,8 +38,8 @@ Tem dois objetivos: **vender jogos** e **ajudar criadores independentes a public
 
 | | |
 |---|---|
-| **Endereço online** | https://SEU-LINK-AQUI |
-| **Repositório** | https://github.com/SEU-USUARIO/gameshaven |
+| **Endereço online** | https://gameshaven.page.gd/ |
+| **Repositório** | https://github.com/Copy-Yan/Games-Haven |
 
 ---
 
